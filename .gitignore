@@ -41,3 +41,5 @@ results/**/*.log
 *.tmp
 *.bak
 ~$*results/**/*.gif
+
+results/**/*.gif
