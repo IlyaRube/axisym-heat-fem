@@ -19,6 +19,7 @@ build-backend = "uv_build"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+pythonpath = [".", "src"]
 addopts = "-ra --basetemp=.pytest-tmp"
 python_files = ["test_*.py"]
 python_classes = ["Test*"]
