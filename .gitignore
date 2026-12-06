@@ -40,4 +40,4 @@ results/**/*.log
 # Temporary files
 *.tmp
 *.bak
-~$*
+~$*results/**/*.gif
