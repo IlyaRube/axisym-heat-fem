@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Virtual environment
+.venv/
+
+# Testing
+.pytest_cache/
+.pytest-tmp/
+.coverage
+.coverage.*
+htmlcov/
+
+# Linters
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating systems
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Generated numerical results
+results/**/*.npz
+results/**/*.npy
+results/**/*.csv
+results/**/*.json
+results/**/*.png
+results/**/*.svg
+results/**/*.pdf
+results/**/*.log
+
+# Temporary files
+*.tmp
+*.bak
+~$*
